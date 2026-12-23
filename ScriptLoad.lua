@@ -897,7 +897,8 @@ do
 
 	Get.MouseButton1Click:Connect(function()
 		-- setclipboard('https://hohocomunity.xyz/api/getkeyv4?hwid=' .. tick())
-		local link = 'https://solid-gold-uwxaafip.edgeone.dev/' -- 'https://-acsu123.pythonanywhere.com/api/getkey?hwid=' .. tick()
+		-- local link = 'https://solid-gold-uwxaafip.edgeone.dev/' -- 'https://-acsu123.pythonanywhere.com/api/getkey?hwid=' .. tick()
+		local link = 'https://thehohocompany.app/api/getkey?hwid=' .. tick() -- 'https://-acsu123.pythonanywhere.com/api/getkey?hwid=' .. tick()
 		if IS_CUSTOM_UI_MODE and CUSTOM_UI_MODE_DATA.IntroText then
 			link = CUSTOM_UI_MODE_DATA.GetKeyLink
 		end
